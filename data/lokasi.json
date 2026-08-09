@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "nama": "Kantor Wali Nagari Koto Baru",
+        "kategori": "pemerintahan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8207022683305766, 
+        "longitude": 100.65702624780802,
+        "deskripsi": "Pusat pemerintahan dan pelayanan masyarakat Nagari Koto Baru.",
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 2,
+        "nama": "SD Muhammadiyah 2 Koto Baru",
+        "kategori": "pendidikan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8266,
+        "longitude": 100.6547,
+        "deskripsi": "Sekolah dasar Muhammadiyah yang berada di wilayah Nagari Koto Baru.",
+        "sumber": "Kemendikdasmen / Verifikasi Google Maps"
+    },
+    {
+        "id": 3,
+        "nama": "SD Negeri 12 Koto Baru",
+        "kategori": "pendidikan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8511,
+        "longitude": 100.6508,
+        "deskripsi": "Sekolah dasar negeri yang berada di wilayah Nagari Koto Baru.",
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 4,
+        "nama": "SDN 22 Koto Baru",
+        "kategori": "pendidikan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8328,
+        "longitude": 100.6541,
+        "deskripsi": "Sekolah dasar negeri yang berada di wilayah Nagari Koto Baru.",
+        "sumber": "Kemendikdasmen / Verifikasi Google Maps"
+    },
+    {
+        "id": 5,
+        "nama": "SD N 39 Koto Baru",
+        "kategori": "pendidikan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8476,
+        "longitude": 100.6437,
+        "deskripsi": "Sekolah dasar negeri yang berada di wilayah Nagari Koto Baru.",
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 6,
+        "nama": "SMP Negeri 2 Kubung",
+        "kategori": "pendidikan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8216,
+        "longitude": 100.6560,
+        "deskripsi": "Sekolah menengah pertama negeri di Kecamatan Kubung yang berlokasi di wilayah Koto Baru.",
+        "sumber": "Data sekolah / Kemendikdasmen"
+    },
+    {
+        "id": 7,
+        "nama": "MAN 1 Solok",
+        "kategori": "pendidikan",
+        "alamat": "Jl. Guguk Panjang No. 35, Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8314,
+        "longitude": 100.6687,
+        "deskripsi": "Madrasah Aliyah Negeri yang berada di Nagari Koto Baru.",
+        "sumber": "Kemendikdasmen / Website Resmi MAN 1 Solok"
+    },
+    {
+        "id": 8,
+        "nama": "Pustu Koto Baru",
+        "kategori": "kesehatan",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8212746245830279, 
+        "longitude": 100.65752529185418,
+        "deskripsi": "Puskesmas Pembantu yang melayani kebutuhan kesehatan masyarakat di wilayah Koto Baru.",
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 9,
+        "nama": "Masjid Raya Koto Baru",
+        "kategori": "ibadah",
+        "alamat": "Jorong Mesjid, Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8204621521473493,
+        "longitude": 100.65706269295369,
+        "deskripsi": "Masjid Raya yang berada di wilayah Nagari Koto Baru.",
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 10,
+        "nama": "Masjid Islamic Center Koto Baru",
+        "kategori": "ibadah",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8347,
+        "longitude": 100.6536,
+        "deskripsi": "Masjid dan pusat kegiatan keagamaan di wilayah Nagari Koto Baru.",
+        "sumber": "Verifikasi Google Maps"
+    }
+]

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>WebGIS Nagari Koto Baru</title>
+
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+
+    <!-- Font Poppins -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- CSS Utama -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- CSS Peta -->
+    <link
+        rel="stylesheet"
+        href="css/map.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================================
+         HEADER
+    ================================================== -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <span class="logo-icon">
+                🗺️
+            </span>
+
+            <span>
+                WEBGIS NAGARI KOTO BARU
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         CONTAINER UTAMA
+    ================================================== -->
+
+    <div class="container">
+
+
+        <!-- =================================================
+             SIDEBAR
+        ================================================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- PENCARIAN -->
+
+            <section class="sidebar-section">
+
+                <h2>
+                    🔎 Pencarian
+                </h2>
+
+                <input
+                    type="text"
+                    id="searchBox"
+                    class="search-box"
+                    placeholder="Cari lokasi..."
+                    autocomplete="off"
+                >
+
+            </section>
+
+
+
+            <!-- GARIS -->
+
+            <hr>
+
+
+
+            <!-- KATEGORI -->
+
+            <section class="sidebar-section">
+
+                <h2>
+                    📂 Kategori
+                </h2>
+
+
+                <div class="category-list">
+
+
+                    <button
+                        class="category-button"
+                        data-category="pemerintahan"
+                    >
+                        🏛️ Pemerintahan
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="pendidikan"
+                    >
+                        🎓 Pendidikan
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="ibadah"
+                    >
+                        🕌 Ibadah
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="kesehatan"
+                    >
+                        🏥 Kesehatan
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="umkm"
+                    >
+                        🛍️ UMKM
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="wisata"
+                    >
+                        🌴 Wisata
+                    </button>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- GARIS -->
+
+            <hr>
+
+
+
+            <!-- LEGENDA -->
+
+            <section class="sidebar-section">
+
+                <h2>
+                    🗺️ Legenda
+                </h2>
+
+
+                <div class="legend-item">
+
+                    <span class="legend-color boundary"></span>
+
+                    <span>
+                        Batas Nagari
+                    </span>
+
+                </div>
+
+
+                <div class="legend-item">
+
+                    <span class="legend-marker">
+                        📍
+                    </span>
+
+                    <span>
+                        Titik Lokasi
+                    </span>
+
+                </div>
+
+            </section>
+
+
+        </aside>
+
+
+
+        <!-- =================================================
+             MAP
+        ================================================== -->
+
+        <main class="map-container">
+
+            <div id="map">
+
+
+                <!-- LOADING -->
+
+                <div id="loading">
+
+                    <div>
+
+                        <div class="loading-spinner"></div>
+
+                        <div>
+                            Memuat Peta Nagari Koto Baru...
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- KOORDINAT -->
+
+                <div id="coordinate"></div>
+
+
+            </div>
+
+        </main>
+
+
+    </div>
+
+
+
+    <!-- =================================================
+         LEAFLET JS
+    ================================================== -->
+
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+
+    <!-- =================================================
+         MAP JS
+    ================================================== -->
+
+    <script src="js/map.js"></script>
+
+
+</body>
+
+</html>
