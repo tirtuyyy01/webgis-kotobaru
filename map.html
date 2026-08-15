@@ -5,34 +5,48 @@
 
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
     <title>WebGIS Nagari Koto Baru</title>
 
 
-    <!-- Leaflet CSS -->
+    <!-- =====================================================
+         LEAFLET CSS
+    ====================================================== -->
+
     <link
         rel="stylesheet"
         href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     >
 
 
-    <!-- Font Poppins -->
+    <!-- =====================================================
+         FONT POPPINS
+    ====================================================== -->
+
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
         rel="stylesheet"
     >
 
 
-    <!-- CSS Utama -->
+    <!-- =====================================================
+         CSS UTAMA
+    ====================================================== -->
+
     <link
         rel="stylesheet"
         href="css/style.css"
     >
 
 
-    <!-- CSS Peta -->
+    <!-- =====================================================
+         CSS PETA
+    ====================================================== -->
+
     <link
         rel="stylesheet"
         href="css/map.css"
@@ -44,9 +58,9 @@
 <body>
 
 
-    <!-- =================================================
+    <!-- =====================================================
          HEADER
-    ================================================== -->
+    ====================================================== -->
 
     <header class="header">
 
@@ -62,51 +76,118 @@
 
         </div>
 
+
+        <!-- Tombol Toggle Mobile -->
+
+        <button
+            type="button"
+            id="sidebarToggle"
+            class="sidebar-toggle-btn"
+            aria-label="Toggle Menu"
+        >
+            🔍 Filter & Cari
+        </button>
+
     </header>
 
 
 
-    <!-- =================================================
+    <!-- =====================================================
          CONTAINER UTAMA
-    ================================================== -->
+    ====================================================== -->
 
     <div class="container">
+
+
+        <!-- Overlay Mobile -->
+
+        <div
+            id="sidebarOverlay"
+            class="sidebar-overlay"
+        ></div>
+
 
 
         <!-- =================================================
              SIDEBAR
         ================================================== -->
 
-        <aside class="sidebar">
+        <aside
+            class="sidebar"
+            id="sidebar"
+        >
 
 
-            <!-- PENCARIAN -->
+            <!-- Tombol Close Mobile -->
 
-            <section class="sidebar-section">
+            <button
+                type="button"
+                id="closeSidebar"
+                class="close-sidebar-btn"
+                aria-label="Tutup Menu"
+            >
+                &times;
+            </button>
+
+
+
+            <!-- =================================================
+                 PENCARIAN
+            ================================================== -->
+
+            <section class="sidebar-section search-section">
 
                 <h2>
                     🔎 Pencarian
                 </h2>
 
-                <input
-                    type="text"
-                    id="searchBox"
-                    class="search-box"
-                    placeholder="Cari lokasi..."
-                    autocomplete="off"
-                >
+
+                <div class="search-input-wrapper">
+
+                    <span class="search-input-icon">
+                        🔍
+                    </span>
+
+
+                    <input
+                        type="text"
+                        id="searchBox"
+                        class="search-box"
+                        placeholder="Cari masjid, sekolah, UMKM..."
+                        autocomplete="off"
+                    >
+
+
+                    <button
+                        type="button"
+                        id="clearSearch"
+                        class="clear-search-btn"
+                        aria-label="Hapus Pencarian"
+                    >
+                        &times;
+                    </button>
+
+                </div>
+
+
+                <!-- HASIL PENCARIAN -->
+
+                <div
+                    id="searchResults"
+                    class="search-results"
+                ></div>
 
             </section>
 
 
 
-            <!-- GARIS -->
-
             <hr>
 
 
 
-            <!-- KATEGORI -->
+            <!-- =================================================
+                 KATEGORI
+            ================================================== -->
 
             <section class="sidebar-section">
 
@@ -118,51 +199,127 @@
                 <div class="category-list">
 
 
+                    <!-- LIHAT SEMUA -->
+
                     <button
+                        type="button"
+                        class="category-button active"
+                        data-kategori="semua"
+                    >
+                        📍 Lihat Semua Lokasi
+                    </button>
+
+
+
+                    <!-- PEMERINTAHAN -->
+
+                    <button
+                        type="button"
                         class="category-button"
-                        data-category="pemerintahan"
+                        data-kategori="pemerintahan"
                     >
                         🏛️ Pemerintahan
                     </button>
 
 
+
+                    <!-- PENDIDIKAN -->
+
                     <button
+                        type="button"
                         class="category-button"
-                        data-category="pendidikan"
+                        data-kategori="pendidikan"
                     >
-                        🎓 Pendidikan
+                        🏫  Pendidikan
                     </button>
 
 
+
+                    <!-- IBADAH -->
+
                     <button
+                        type="button"
                         class="category-button"
-                        data-category="ibadah"
+                        data-kategori="ibadah"
                     >
                         🕌 Ibadah
                     </button>
 
 
+
+                    <!-- KESEHATAN -->
+
                     <button
+                        type="button"
                         class="category-button"
-                        data-category="kesehatan"
+                        data-kategori="kesehatan"
                     >
                         🏥 Kesehatan
                     </button>
 
 
+
+                    <!-- UMKM -->
+
                     <button
+                        type="button"
                         class="category-button"
-                        data-category="umkm"
+                        data-kategori="umkm"
                     >
                         🛍️ UMKM
                     </button>
 
 
+
+                    <!-- WISATA -->
+
                     <button
+                        type="button"
                         class="category-button"
-                        data-category="wisata"
+                        data-kategori="wisata"
                     >
                         🌴 Wisata
+                    </button>
+
+
+
+                    <!-- =================================================
+                         KATEGORI BARU
+                    ================================================== -->
+
+
+                    <!-- OLAHRAGA -->
+
+                    <button
+                        type="button"
+                        class="category-button"
+                        data-kategori="olahraga"
+                    >
+                        ⚽ Olahraga
+                    </button>
+
+
+
+                    <!-- BUDAYA -->
+
+                    <button
+                        type="button"
+                        class="category-button"
+                        data-kategori="budaya"
+                    >
+                        🎭 Budaya
+                    </button>
+
+
+
+                    <!-- FASILITAS UMUM -->
+
+                    <button
+                        type="button"
+                        class="category-button"
+                        data-kategori="fasilitas_umum"
+                    >
+                        🏤 Fasilitas Umum
                     </button>
 
 
@@ -172,13 +329,13 @@
 
 
 
-            <!-- GARIS -->
-
             <hr>
 
 
 
-            <!-- LEGENDA -->
+            <!-- =================================================
+                 LEGENDA
+            ================================================== -->
 
             <section class="sidebar-section">
 
@@ -218,7 +375,7 @@
 
 
         <!-- =================================================
-             MAP
+             AREA PETA
         ================================================== -->
 
         <main class="map-container">
@@ -243,9 +400,20 @@
                 </div>
 
 
+
                 <!-- KOORDINAT -->
 
-                <div id="coordinate"></div>
+                <div id="coordinate">
+
+                    <strong>
+                        Koordinat
+                    </strong>
+
+                    <br>
+
+                    Gerakkan mouse di atas peta
+
+                </div>
 
 
             </div>
@@ -257,18 +425,19 @@
 
 
 
-    <!-- =================================================
-         LEAFLET JS
-    ================================================== -->
+    <!-- =====================================================
+         LEAFLET JAVASCRIPT
+    ====================================================== -->
 
     <script
-        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
-    </script>
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    ></script>
 
 
-    <!-- =================================================
-         MAP JS
-    ================================================== -->
+
+    <!-- =====================================================
+         MAP JAVASCRIPT
+    ====================================================== -->
 
     <script src="js/map.js"></script>
 

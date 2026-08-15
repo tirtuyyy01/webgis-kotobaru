@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGIS Nagari Koto Baru - Kab. Solok</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .bg-brand-green { background-color: #14532d; } /* Hijau tua konsisten dengan navbar map */
+        .hover-bg-brand-green:hover { background-color: #0f3f22; }
+        .text-brand-green { color: #14532d; }
+        .border-brand-green { border-color: #14532d; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-full antialiased selection:bg-emerald-800 selection:text-white">
+
+    <!-- Top Bar / Navbar -->
+    <nav class="bg-brand-green border-b border-emerald-950 sticky top-0 z-30 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-emerald-800 border border-emerald-700/60 text-white flex items-center justify-center text-base shadow-sm">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <div>
+                    <span class="text-sm font-extrabold tracking-wide text-white block leading-tight uppercase">WebGIS Nagari Koto Baru</span>
+                    <span class="text-[11px] text-emerald-200 block font-medium">Kec. Kubung, Kab. Solok, Sumatera Barat</span>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <a href="map.html" class="inline-flex items-center gap-2 bg-white hover:bg-emerald-50 text-brand-green text-xs font-bold px-4 py-2 rounded-lg transition duration-150 shadow-sm">
+                    <span>Buka Peta</span>
+                    <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="flex-1 flex items-center justify-center py-12 sm:py-16 px-4">
+        <div class="max-w-4xl w-full mx-auto">
+            
+            <!-- Main Content Card -->
+            <div class="bg-white border border-slate-200/80 rounded-2xl p-6 sm:p-10 shadow-sm">
+                
+                <!-- Tagline Wilayah -->
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-semibold mb-6">
+                    <i class="fa-solid fa-location-dot text-emerald-700"></i>
+                    <span>Nagari Koto Baru • Kode Pos 27361</span>
+                </div>
+
+                <!-- Headline Utama -->
+                <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-snug sm:leading-snug mb-4">
+                    Peta Digital & Direktori Fasilitas Wilayah Nagari Koto Baru
+                </h1>
+
+                <!-- Paragraf Pengantar -->
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-8 max-w-2xl">
+                    Sistem informasi geospasial untuk memetakan persebaran titik pelayanan pemerintahan nagari, sarana pendidikan, fasilitas kesehatan, tempat ibadah, serta pusat UMKM secara interaktif.
+                </p>
+
+                <!-- Tombol Navigasi Utama -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mb-10">
+                    <a href="map.html" class="inline-flex items-center justify-center gap-2.5 bg-brand-green hover-bg-brand-green text-white font-bold text-sm px-6 py-3.5 rounded-xl shadow-md shadow-emerald-950/20 transition duration-150">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Jelajahi Peta Interaktif</span>
+                        <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Ringkasan Metadata Wilayah -->
+                <div class="border-t border-slate-100 pt-6">
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Informasi Wilayah Administrasi</p>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+                        <div class="bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl">
+                            <span class="text-[11px] text-slate-500 block mb-0.5">Nagari</span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Koto Baru</span>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl">
+                            <span class="text-[11px] text-slate-500 block mb-0.5">Kecamatan</span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Kubung</span>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl">
+                            <span class="text-[11px] text-slate-500 block mb-0.5">Kabupaten / Prov.</span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Solok, Sumatera barat</span>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-200/80 p-3.5 rounded-xl">
+                            <span class="text-[11px] text-slate-500 block mb-0.5">Cakupan Data</span>
+                            <span class="text-xs sm:text-sm font-bold text-emerald-800">Fasilitas & UMKM</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Ringkas -->
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 px-2 gap-2">
+                <span>© 2026 WebGIS Nagari Koto Baru. Sistem Informasi Geografis.</span>
+                <span class="text-slate-400">Leaflet JS • OpenStreetMap</span>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

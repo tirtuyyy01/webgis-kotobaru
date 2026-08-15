@@ -14,8 +14,8 @@
         "nama": "SD Muhammadiyah 2 Koto Baru",
         "kategori": "pendidikan",
         "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
-        "latitude": -0.8266,
-        "longitude": 100.6547,
+        "latitude": -0.826611700922456, 
+        "longitude": 100.65467854198505,
         "deskripsi": "Sekolah dasar Muhammadiyah yang berada di wilayah Nagari Koto Baru.",
         "sumber": "Kemendikdasmen / Verifikasi Google Maps"
     },
@@ -24,8 +24,8 @@
         "nama": "SD Negeri 12 Koto Baru",
         "kategori": "pendidikan",
         "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
-        "latitude": -0.8511,
-        "longitude": 100.6508,
+        "latitude": -0.8520381825220621, 
+        "longitude": 100.64996438672014,
         "deskripsi": "Sekolah dasar negeri yang berada di wilayah Nagari Koto Baru.",
         "sumber": "Verifikasi Google Maps"
     },
@@ -64,8 +64,8 @@
         "nama": "MAN 1 Solok",
         "kategori": "pendidikan",
         "alamat": "Jl. Guguk Panjang No. 35, Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
-        "latitude": -0.8314,
-        "longitude": 100.6687,
+        "latitude": -0.8317076590523086,
+        "longitude":  100.66874487806497,
         "deskripsi": "Madrasah Aliyah Negeri yang berada di Nagari Koto Baru.",
         "sumber": "Kemendikdasmen / Website Resmi MAN 1 Solok"
     },
@@ -94,9 +94,146 @@
         "nama": "Masjid Islamic Center Koto Baru",
         "kategori": "ibadah",
         "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
-        "latitude": -0.8347,
-        "longitude": 100.6536,
+        "latitude": -0.8307510597026926, 
+        "longitude": 100.65293647344132,
         "deskripsi": "Masjid dan pusat kegiatan keagamaan di wilayah Nagari Koto Baru.",
         "sumber": "Verifikasi Google Maps"
+    },
+        {
+        "id": 11,
+        "nama": "GOR Batu Batupang",
+        "kategori": "olahraga",
+        "alamat": "Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Gelanggang olahraga yang berada di wilayah Nagari Koto Baru dan digunakan untuk kegiatan olahraga serta aktivitas masyarakat.",
+        "latitude": -0.8414615521603986,
+        "longitude": 100.64815543051421,
+        "sumber": "Google Maps"
+    },
+
+    {
+        "id": 12,
+        "nama": "Balai Adat Nagari Koto Baru",
+        "kategori": "budaya",
+        "alamat": "Sekitar Kantor Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Balai adat yang berada di sekitar kawasan Kantor Nagari Koto Baru dan menjadi bagian dari fasilitas adat dan kegiatan masyarakat nagari.",
+        "latitude": -0.8209611545638722,
+        "longitude": 100.65729076950603,
+        "sumber": "Google Maps"
+    },
+
+    {
+        "id": 13,
+        "nama": "SDN 03 Koto Baru",
+        "kategori": "pendidikan",
+        "alamat": "Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Sekolah dasar yang berada di wilayah Nagari Koto Baru.",
+        "latitude": -0.8213191632593976,
+        "longitude": 100.65708634099758,
+        "sumber": "Google Maps"
+    },
+
+    {
+        "id": 14,
+        "nama": "TK Negeri 1 Koto Baru",
+        "kategori": "pendidikan",
+        "alamat": "Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Taman kanak-kanak negeri yang berada di wilayah Nagari Koto Baru.",
+        "latitude": -0.8210222670324836,
+        "longitude": 100.65704701295468,
+        "sumber": "Google Maps"
+    },
+
+    {
+        "id": 15,
+        "nama": "Pemandian Aia Angek Bukik Kili",
+        "kategori": "wisata",
+        "alamat": "Bukik Kili, Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Objek wisata pemandian air panas yang berada di kawasan Bukik Kili.",
+        "latitude": -0.8556613935813682,
+        "longitude": 100.65186161008438,
+        "sumber": "Google Maps"
+    },
+
+    {
+        "id": 16,
+        "nama": "SPBU Koto Baru",
+        "kategori": "fasilitas_umum",
+        "alamat": "Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Stasiun pengisian bahan bakar umum yang berada di wilayah Nagari Koto Baru.",
+        "latitude": -0.8290512401050855,
+        "longitude": 100.65470485490803,
+        "sumber": "Google Maps"
+    },
+
+    {
+        "id": 17,
+        "nama": "Sanggar Lubuak Limpapeh",
+        "kategori": "budaya",
+        "alamat": "Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Sanggar yang menjadi bagian dari kegiatan seni dan budaya masyarakat di wilayah Nagari Koto Baru.",
+        "latitude": -0.815926591125143,
+        "longitude": 100.6542940762625,
+        "sumber": "Google Maps"
+    },
+        {
+        "id": 18,
+        "nama": "Lapangan Bola Koto Baru",
+        "kategori": "olahraga",
+        "alamat": "Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Lapangan olahraga yang digunakan untuk kegiatan sepak bola dan aktivitas olahraga masyarakat Nagari Koto Baru.",
+        "latitude": -0.820279411206723,
+        "longitude": 100.65470060307423,
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 19,
+        "nama": "Kantor Pos Koto Baru",
+        "kategori": "fasilitas_umum",
+        "alamat": "Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "Fasilitas layanan pos yang melayani kebutuhan masyarakat di wilayah Koto Baru.",
+        "latitude": -0.8286699920585059,
+        "longitude": 100.65464496511647,
+        "sumber": "Verifikasi Google Maps"
+    },
+    {
+        "id": 20,
+        "nama": "Esi Maestro Kuliner",
+        "kategori": "umkm",
+        "alamat": "Jorong Bawah Duku, Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "deskripsi": "UMKM yang memproduksi berbagai olahan ikan dan makanan, dengan ikan bilih goreng sebagai salah satu produk unggulan.",
+        "latitude": -0.8223158865122085,
+        "longitude": 100.6597337449039,
+        "sumber": "Kunjungan KKN / Verifikasi Google Maps"
+    },
+    {
+        "id": 21,
+        "nama": "Usaha Sulaman Benang Emas dan Perak (RINI)",
+        "kategori": "umkm",
+        "alamat": "Jl. Muaro Panas No. 155, Jorong Bawah Duku, Nagari Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat",
+        "latitude": -0.8230502690504983,
+        "longitude": 100.66021528827817,
+        "deskripsi": "Usaha kerajinan yang memproduksi berbagai jenis sulaman menggunakan benang emas dan perak. Usaha ini menjadi salah satu bentuk kerajinan masyarakat yang mempertahankan keterampilan dan nilai seni sulaman tradisional di Nagari Koto Baru.",
+        "sumber": "Verifikasi Google Maps / Kunjungan KKN"
+    },
+    {
+        "id": 22,
+        "nama": "Rumah Batik Tulis Salingka Tabek",
+        "kategori": "umkm",
+        "alamat": "Jl. Raya Muara Panas - Koto Baru, Koto Baru, Kecamatan Kubung, Kabupaten Solok, Sumatera Barat 27361",
+        "latitude": -0.8253634156183441,
+        "longitude": 100.66041992767194,
+        "deskripsi": "Rumah Batik Tulis Salingka Tabek merupakan usaha kerajinan batik yang berada di wilayah Nagari Koto Baru. Usaha ini menjadi bagian dari kegiatan ekonomi kreatif dan kerajinan masyarakat setempat.",
+        "produk": [
+            "Batik tulis",
+            "Kerajinan batik"
+            ],
+        "instagram": "https://www.instagram.com/batiktulissalingka?igsh=MXRndHptZThwbXNwaA==&igsi=MXRndHptZThwbXNwaA==",
+        "facebook": "Batik Tulis Salingka Tabek",
+        "no_hp": [
+            "085264929551",
+            "081267147728"
+            ],
+        "video": "",
+        "sumber": "Kunjungan KKN / Verifikasi Google Maps"
     }
 ]

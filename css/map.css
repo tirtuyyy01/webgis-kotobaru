@@ -5,563 +5,797 @@
 
 
 /* =====================================================
-   MAP CONTAINER
+   1. MAP & LAYOUT
    ===================================================== */
 
 #map {
-
     width: 100%;
-
-    height: calc(100vh - 193px);
-
-    min-height: 500px;
-
+    height: 100%;
     position: relative;
-
-    background-color: #e5e7eb;
-
 }
 
-
-/* =====================================================
-   LEAFLET MAP
-   ===================================================== */
-
-.leaflet-container {
-
-    font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
-
-    background-color: #e5e7eb;
-
-}
-
-
-/* =====================================================
-   ZOOM CONTROL
-   ===================================================== */
-
-.leaflet-control-zoom {
-
-    border: none !important;
-
-    box-shadow:
-        0 2px 8px rgba(0, 0, 0, 0.2) !important;
-
-}
-
-.leaflet-control-zoom a {
-
-    width: 34px !important;
-
-    height: 34px !important;
-
-    line-height: 34px !important;
-
-    font-size: 20px !important;
-
-    color: #14532d !important;
-
-    background-color: white !important;
-
-}
-
-.leaflet-control-zoom a:hover {
-
-    background-color: #f0fdf4 !important;
-
-}
-
-
-/* =====================================================
-   SCALE BAR
-   ===================================================== */
-
-.leaflet-control-scale {
-
-    margin-bottom: 10px !important;
-
-    margin-left: 10px !important;
-
-}
-
-.leaflet-control-scale-line {
-
-    border:
-        2px solid #14532d !important;
-
-    border-top: none !important;
-
-    color: #14532d !important;
-
-    background-color:
-        rgba(255, 255, 255, 0.9) !important;
-
-    font-size: 11px !important;
-
-    font-weight: 600 !important;
-
-}
-
-
-/* =====================================================
-   HOME & FULLSCREEN BUTTON
-   ===================================================== */
-
-.leaflet-bar {
-
-    border: none !important;
-
-    box-shadow:
-        0 2px 8px rgba(0, 0, 0, 0.2) !important;
-
-}
-
-.leaflet-bar button {
-
+.container {
     display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    color: #14532d;
-
+    height: calc(100vh - 60px);
+    width: 100%;
+    overflow: hidden;
+    position: relative;
 }
 
-.leaflet-bar button:hover {
-
-    background-color: #f0fdf4 !important;
-
-    color: #166534 !important;
-
+.map-container {
+    flex: 1;
+    height: 100%;
+    position: relative;
 }
 
 
 /* =====================================================
-   POPUP
+   2. CUSTOM MARKER
+   ===================================================== */
+
+.custom-marker-wrapper {
+    background: transparent !important;
+    border: none !important;
+}
+
+.custom-marker {
+    width: 40px;
+    height: 40px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid white;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+    color: white;
+    font-size: 18px;
+    line-height: 1;
+    text-align: center;
+}
+
+.custom-marker span {
+    transform: rotate(45deg);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Warna Marker Per Kategori */
+
+.custom-marker.marker-pemerintahan {
+    background: #166534;
+}
+
+.custom-marker.marker-pendidikan {
+    background: #7c3aed;
+}
+
+.custom-marker.marker-ibadah {
+    background: #2563eb;
+}
+
+.custom-marker.marker-kesehatan {
+    background: #dc2626;
+}
+
+.custom-marker.marker-umkm {
+    background: #f97316;
+}
+
+.custom-marker.marker-wisata {
+    background: #0d9488;
+}
+
+.custom-marker.marker-olahraga {
+    background: #16a34a;
+}
+
+.custom-marker.marker-fasilitas-umum {
+    background: #475569;
+}
+
+.custom-marker.marker-budaya {
+    background: #a855f7;
+}
+
+.custom-marker.marker-default {
+    background: #6b7280;
+}
+
+
+/* =====================================================
+   3. POPUP DASAR
    ===================================================== */
 
 .leaflet-popup-content-wrapper {
-
-    border-radius: 10px;
-
-    box-shadow:
-        0 4px 15px rgba(0, 0, 0, 0.2);
-
+    border-radius: 12px;
+    max-width: 380px;
+    /* Hapus max-height di wrapper agar Leaflet mengatur scroll di kontennya */
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
 .leaflet-popup-content {
-
-    margin: 14px;
-
-    font-size: 13px;
-
-    line-height: 1.6;
-
-}
-
-.leaflet-popup-tip {
-
-    box-shadow:
-        2px 2px 5px rgba(0, 0, 0, 0.1);
-
-}
-
-
-/* =====================================================
-   LEAFLET ATTRIBUTION
-   ===================================================== */
-
-.leaflet-control-attribution {
-
-    background-color:
-        rgba(255, 255, 255, 0.9) !important;
-
-    padding: 4px 7px !important;
-
-    font-size: 10px !important;
-
-}
-
-
-/* =====================================================
-   KOORDINAT MOUSE
-   ===================================================== */
-
-#coordinate {
-
-    position: absolute;
-
-    left: 10px;
-
-    bottom: 10px;
-
-    z-index: 1000;
-
-    min-width: 145px;
-
-    padding: 8px 12px;
-
-    background-color:
-        rgba(255, 255, 255, 0.95);
-
-    border-radius: 6px;
-
-    box-shadow:
-        0 2px 8px rgba(0, 0, 0, 0.2);
-
-    color: #374151;
-
-    font-size: 11px;
-
+    margin: 14px 18px 14px 18px !important;
     line-height: 1.5;
+    scrollbar-width: thin;
+}
 
-    pointer-events: none;
+/* Scrollbar popup */
+.leaflet-popup-content::-webkit-scrollbar {
+    width: 6px;
+}
 
+.leaflet-popup-content::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.leaflet-popup-content::-webkit-scrollbar-thumb {
+    background: #86efac;
+    border-radius: 10px;
+}
+
+.leaflet-popup-content::-webkit-scrollbar-thumb:hover {
+    background: #4ade80;
 }
 
 
 /* =====================================================
-   LOADING SCREEN
-   ===================================================== */
-
-#loading {
-
-    position: absolute;
-
-    inset: 0;
-
-    z-index: 2000;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    background-color:
-        rgba(255, 255, 255, 0.95);
-
-    color: #14532d;
-
-    text-align: center;
-
-    font-size: 15px;
-
-    font-weight: 600;
-
-}
-
-
-/* =====================================================
-   LOADING ANIMATION
-   ===================================================== */
-
-.loading-spinner {
-
-    width: 38px;
-
-    height: 38px;
-
-    margin: 0 auto 12px;
-
-    border:
-        4px solid #dcfce7;
-
-    border-top:
-        4px solid #166534;
-
-    border-radius: 50%;
-
-    animation:
-        spin 1s linear infinite;
-
-}
-
-@keyframes spin {
-
-    from {
-
-        transform: rotate(0deg);
-
-    }
-
-    to {
-
-        transform: rotate(360deg);
-
-    }
-
-}
-
-
-/* =====================================================
-   RESPONSIVE — TABLET
-   ===================================================== */
-
-@media (max-width: 900px) {
-
-    #map {
-
-        height: calc(100vh - 180px);
-
-        min-height: 450px;
-
-    }
-
-}
-
-
-/* =====================================================
-   RESPONSIVE — MOBILE
-   ===================================================== */
-
-@media (max-width: 600px) {
-
-    #map {
-
-        height: calc(100vh - 230px);
-
-        min-height: 400px;
-
-    }
-
-
-    .leaflet-control-zoom a {
-
-        width: 32px !important;
-
-        height: 32px !important;
-
-        line-height: 32px !important;
-
-    }
-
-
-    #coordinate {
-
-        left: 5px;
-
-        bottom: 5px;
-
-        min-width: 120px;
-
-        font-size: 10px;
-
-        padding: 6px 8px;
-
-    }
-
-
-    .leaflet-control-scale {
-
-        margin-left: 5px !important;
-
-        margin-bottom: 5px !important;
-
-    }
-
-}
-/* =====================================================
-   CUSTOM MARKER
-   ===================================================== */
-
-.custom-marker {
-
-    background: transparent;
-
-    border: none;
-
-}
-
-
-.marker-wrapper {
-
-    width: 42px;
-
-    height: 48px;
-
-    display: flex;
-
-    align-items: flex-start;
-
-    justify-content: center;
-
-}
-
-
-.marker-icon {
-
-    width: 38px;
-
-    height: 38px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    background: white;
-
-    border: 3px solid var(--marker-color);
-
-    border-radius: 50% 50% 50% 0;
-
-    transform: rotate(-45deg);
-
-    box-shadow:
-        0 3px 8px rgba(0, 0, 0, 0.3);
-
-    font-size: 18px;
-
-}
-
-
-.marker-icon::first-letter {
-
-    transform: rotate(45deg);
-
-}
-
-
-/* =====================================================
-   POPUP LOKASI
+   4. LOCATION POPUP
    ===================================================== */
 
 .location-popup {
-
-    overflow: hidden;
-
-    border-radius: 8px;
-
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    width: 100%;
+    box-sizing: border-box;
+    /* Beri padding bawah agar elemen terakhir (sumber/koordinat) tidak mepet/terpotong */
+    padding-bottom: 12px;
 }
 
+.location-popup h3,
+.popup-name {
+    font-size: 18px;
+    line-height: 1.3;
+    color: #14532d;
+    margin: 0 0 12px 0;
+    font-weight: 700;
+}
+
+/* =====================================================
+   5. KATEGORI POPUP
+   ===================================================== */
 
 .popup-category {
-
-    padding: 9px 12px;
-
+    display: inline-block;
     color: white;
-
+    padding: 5px 10px;
+    border-radius: 20px;
     font-size: 12px;
-
-    font-weight: 600;
-
-}
-
-
-.popup-content {
-
-    padding: 12px;
-
-}
-
-
-.popup-content h3 {
-
-    margin: 0 0 10px;
-
-    color: #14532d;
-
-    font-size: 16px;
-
-    font-weight: 700;
-
-    line-height: 1.4;
-
-}
-
-
-.popup-info {
-
+    font-weight: bold;
     margin-bottom: 10px;
-
-}
-
-
-.popup-info strong {
-
-    display: block;
-
-    margin-bottom: 3px;
-
-    color: #374151;
-
-    font-size: 11px;
-
-}
-
-
-.popup-info p {
-
-    margin: 0;
-
-    color: #6b7280;
-
-    font-size: 11px;
-
-    line-height: 1.5;
-
-}
-
-
-.popup-direction {
-
-    display: block;
-
-    margin-top: 12px;
-
-    padding: 9px 12px;
-
-    background: #14532d;
-
-    color: white !important;
-
-    text-decoration: none;
-
-    text-align: center;
-
-    border-radius: 6px;
-
-    font-size: 12px;
-
-    font-weight: 600;
-
-    transition: background 0.2s;
-
-}
-
-
-.popup-direction:hover {
-
     background: #166534;
-
 }
 
 
 /* =====================================================
-   BOUNDARY POPUP
+   6. ISI POPUP
    ===================================================== */
 
-.boundary-popup {
+.popup-section {
+    margin-bottom: 10px;
+}
 
-    font-size: 13px;
-
-    line-height: 1.6;
-
+.popup-section strong {
+    display: block;
+    font-size: 12px;
     color: #374151;
+    margin-bottom: 3px;
+}
 
+.popup-section p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4b5563;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.location-popup p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4b5563;
+    margin: 0 0 10px 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.location-popup p strong {
+    color: #1f2937;
 }
 
 
-.boundary-popup strong {
+/* =====================================================
+   7. PETUNJUK ARAH
+   ===================================================== */
 
+.direction-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    background: #166534;
+    color: white !important;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 12px;
+    transition: .2s;
+}
+
+.direction-button:hover {
+    background: #14532d;
+}
+
+
+/* =====================================================
+   8. SUMBER
+   ===================================================== */
+
+.popup-source {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 10px;
+    color: #9ca3af;
+}
+
+
+/* =====================================================
+   9. POPUP UMKM
+   ===================================================== */
+
+.umkm-popup {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   GALERI UMKM - CAROUSEL HORIZONTAL
+   ===================================================== */
+
+.umkm-gallery-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+/* Area slide */
+
+.umkm-gallery {
+    display: flex;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    border-radius: 9px;
+    background: #0f172a;
+}
+
+/* Hilangkan scrollbar Chrome / Edge */
+
+.umkm-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+/* Setiap foto = satu slide */
+
+.umkm-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+}
+
+/* Foto Desktop: 320px + contain agar utuh sempurna */
+
+.umkm-popup-image {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    border-radius: 9px;
+}
+
+
+/* =====================================================
+   TOMBOL SLIDE
+   ===================================================== */
+
+.umkm-gallery-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    font-size: 26px;
+    line-height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.umkm-gallery-button:hover {
+    background: rgba(0, 0, 0, 0.85);
+    transform: translateY(-50%) scale(1.05);
+}
+
+.umkm-gallery-prev {
+    left: 8px;
+}
+
+.umkm-gallery-next {
+    right: 8px;
+}
+
+
+/* =====================================================
+   PRODUK UMKM
+   ===================================================== */
+
+.umkm-product-list {
+    margin: 5px 0 0 0;
+    padding-left: 20px;
+}
+
+.umkm-product-list li {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4b5563;
+    margin-bottom: 2px;
+}
+
+
+/* =====================================================
+   TOMBOL SOSIAL UMKM
+   ===================================================== */
+
+.umkm-social-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    color: white !important;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+/* Instagram */
+
+.instagram-button {
+    background: #e1306c;
+}
+
+.instagram-button:hover {
+    background: #c9285f;
+}
+
+/* Video */
+
+.video-button {
+    background: #dc2626;
+}
+
+.video-button:hover {
+    background: #b91c1c;
+}
+
+
+/* =====================================================
+   KOORDINAT UMKM
+   ===================================================== */
+
+.popup-coordinate {
+    margin-top: 12px;
+}
+
+
+/* =====================================================
+   10. NAGARI POPUP
+   ===================================================== */
+
+.nagari-popup {
+    line-height: 1.5;
+}
+
+.popup-title {
+    font-size: 17px;
+    font-weight: bold;
     color: #14532d;
+    margin-bottom: 5px;
+}
 
+.popup-subtitle {
+    color: #4b5563;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   11. MAP CONTROL
+   ===================================================== */
+
+.custom-map-control {
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: white;
+    color: #166534;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.custom-map-control:hover {
+    background: #f0fdf4;
+}
+
+
+/* =====================================================
+   12. LEGEND
+   ===================================================== */
+
+.map-legend {
+    background: white;
+    padding: 12px 14px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .2);
+    min-width: 180px;
+    font-family: Arial, sans-serif;
+}
+
+.legend-title {
     font-size: 15px;
+    font-weight: bold;
+    color: #14532d;
+    margin-bottom: 9px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid #e5e7eb;
+}
 
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 7px 0;
+    font-size: 12px;
+    color: #374151;
+}
+
+.legend-boundary {
+    width: 24px;
+    height: 12px;
+    border: 3px solid #166534;
+    background: rgba(74, 222, 128, .2);
+    border-radius: 3px;
+}
+
+.legend-marker {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   13. SEARCH
+   ===================================================== */
+
+.search-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.search-input-icon {
+    position: absolute;
+    left: 12px;
+    font-size: 14px;
+    color: #6b7280;
+    pointer-events: none;
+}
+
+.search-box {
+    width: 100%;
+    padding: 10px 36px 10px 36px !important;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-box:focus {
+    border-color: #166534;
+    box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.15);
+}
+
+.clear-search-btn {
+    position: absolute;
+    right: 8px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #9ca3af;
+    cursor: pointer;
+    display: none;
+    padding: 2px 6px;
+    line-height: 1;
+}
+
+.clear-search-btn:hover {
+    color: #374151;
+}
+
+.search-results {
+    display: none;
+    margin-top: 8px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    max-height: 220px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.location-result {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-bottom: 1px solid #f3f4f6;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.location-result:last-child {
+    border-bottom: none;
+}
+
+.location-result:hover,
+.location-result:active {
+    background: #f0fdf4;
+}
+
+.location-result-icon {
+    font-size: 18px;
+}
+
+.location-result-content strong {
+    display: block;
+    font-size: 13px;
+    color: #14532d;
+}
+
+.location-result-content span {
+    display: block;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.no-result {
+    padding: 12px;
+    font-size: 13px;
+    color: #6b7280;
+    text-align: center;
+}
+
+
+/* =====================================================
+   14. USER LOCATION
+   ===================================================== */
+
+.user-location-popup {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   15. FULLSCREEN
+   ===================================================== */
+
+#map:fullscreen {
+    width: 100vw;
+    height: 100vh;
+}
+
+
+/* =====================================================
+   16. RESPONSIVE MOBILE
+   ===================================================== */
+
+@media (min-width: 769px) {
+    .sidebar-toggle-btn,
+    .close-sidebar-btn,
+    .sidebar-overlay {
+        display: none !important;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .leaflet-popup-content-wrapper {
+        max-width: 320px;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .leaflet-popup-content {
+        margin: 12px 14px !important;
+    }
+
+    .location-popup {
+        width: 260px;
+        max-width: 100%;
+        padding-bottom: 10px;
+    }
+
+
+    /* =================================================
+       SIDEBAR DRAWER
+       ================================================= */
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 85%;
+        max-width: 320px;
+        height: 100vh;
+        z-index: 2000;
+        background: #ffffff;
+        box-shadow: 4px 0 15px rgba(0, 0, 0, 0.25);
+        transition: left 0.3s ease-in-out;
+        overflow-y: auto;
+        padding: 25px 18px;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+
+    /* =================================================
+       TOGGLE & CLOSE
+       ================================================= */
+
+    .sidebar-toggle-btn {
+        display: inline-block;
+        background: #166534;
+        color: white;
+        border: none;
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .close-sidebar-btn {
+        display: block;
+        position: absolute;
+        top: 12px;
+        right: 15px;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: #374151;
+        cursor: pointer;
+        line-height: 1;
+    }
+
+
+    /* =================================================
+       OVERLAY
+       ================================================= */
+
+    .sidebar-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 1999;
+    }
+
+    .sidebar-overlay.active {
+        display: block;
+    }
+
+
+    /* =================================================
+       SEMBUNYIKAN KOORDINAT
+       ================================================= */
+
+    #coordinate,
+    .map-legend {
+        display: none !important;
+    }
+
+
+    /* =================================================
+       POPUP MOBILE
+       ================================================= */
+
+    .leaflet-popup-content-wrapper {
+        max-width: 320px;
+        max-height: calc(100vh - 110px);
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .leaflet-popup-content {
+        max-height: calc(100vh - 145px);
+        overflow-y: auto;
+        overflow-x: hidden;
+        margin: 12px 14px;
+    }
+
+    .location-popup {
+        width: 250px;
+        max-width: 100%;
+    }
+
+
+    /* =================================================
+       FOTO UMKM MOBILE
+       ================================================= */
+
+    .umkm-popup-image {
+        height: 260px;
+    }
+
+
+    /* =================================================
+       TOMBOL UMKM MOBILE
+       ================================================= */
+
+    .umkm-social-button,
+    .direction-button {
+        padding: 12px;
+        font-size: 14px;
+    }
 }
